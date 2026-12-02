@@ -1,5 +1,5 @@
 {
-  "pages": ["pages/tree/index"],
+  "pages": ["pages/tree/index", "pages/original/index"],
   "window": {
     "navigationBarTitleText": "3D 圣诞树",
     "navigationBarBackgroundColor": "#0b1d16",
@@ -9,4 +9,3 @@
   "style": "v2",
   "sitemapLocation": "sitemap.json"
 }
-

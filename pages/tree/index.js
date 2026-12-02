@@ -54,6 +54,10 @@ Page({
     });
   },
 
+  openOriginal() {
+    wx.navigateTo({ url: '/pages/original/index' });
+  },
+
   loadPhotoImages(paths) {
     if (!this.canvas) return;
     let pending = paths.length;
@@ -282,4 +286,3 @@ Page({
     ctx.shadowBlur = 0;
   }
 });
-
