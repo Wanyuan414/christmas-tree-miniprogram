@@ -7,7 +7,7 @@
 
 ## 把原版网页接入小程序
 
-微信小程序需要通过 `web-view` 加载已部署的 HTTPS 网页。把本工程推送到自己有权限的 GitHub 仓库，并在仓库设置中将 Pages 发布源设为 **GitHub Actions** 后，`.github/workflows/deploy-original-h5.yml` 会把 `h5/` 目录发布到 GitHub Pages。
+微信小程序需要通过 `web-view` 加载已部署的 HTTPS 网页。`.github/workflows/deploy-original-h5.yml` 会把 `h5/` 目录发布到 GitHub Pages。为兼容 GitHub 文件接口的上传大小限制，公开仓库中的 `.github/source-parts/` 保存原版 HTML 的 Base64 分段；工作流会先自动还原为 `h5/index.html`。
 
 发布后还需在小程序后台的“开发管理 → 开发设置 → 业务域名”中完成域名配置。之后把 Pages 地址接入一个小程序 `web-view` 页面即可。当前工程的网页源码已备好，但由于还没有可用的托管地址和域名配置，主页面暂时仍是原生 Canvas 版本。
 

@@ -1,0 +1,17 @@
+<view class="page">
+  <canvas
+    type="2d"
+    id="treeCanvas"
+    class="tree-canvas"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  />
+  <view class="toolbar">
+    <view class="photo-count">{{photoCount}} / 18 张</view>
+    <button class="action primary" bindtap="choosePhotos">添加照片</button>
+    <button class="action save" bindtap="saveImage">保存图片</button>
+    <button class="action secondary" bindtap="clearPhotos">清空</button>
+  </view>
+</view>
+
